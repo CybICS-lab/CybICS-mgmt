@@ -3,7 +3,7 @@
 Guidance for Claude Code and other AI assistants working in this repository.
 
 CybICS-mgmt (called CybICS-CTF until October 2026) is the **optional** central server for
-[CybICS](https://github.com/mniedermaier/CybICS), the open-source ICS security training platform. It
+[CybICS](https://github.com/CybICS-lab/CybICS), the open-source ICS security training platform. It
 runs CTF events and manages the fleet of CybICS installations (`docs/MGMT_DESIGN.md`: decisions,
 phases and the fleet invariants). It ships together with the CybICS release that replaces v1.2.4, so
 there is no compatibility with earlier clients. Virtual CybICS installations (Docker on a laptop) and

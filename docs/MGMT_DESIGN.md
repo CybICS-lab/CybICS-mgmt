@@ -17,7 +17,7 @@ replacing v1.2.4. That release ships `MgmtClient` instead of v1.2.4's CTF-only c
 | Compatibility | None with earlier clients. CybICS-mgmt ships together with the CybICS release that replaces v1.2.4, so no deployed client has to be supported: no compatibility layer for the rename, no second identity. |
 | Identity | The **device** is the only identity. It enrols once and its token authenticates every call. Taking part in an event is a membership of the device in a team (an *instance*), not a second enrolment. |
 | API | `/api/v1` is a fresh contract ([API.md](API.md)), valid from that CybICS release on: one enrolment, one heartbeat, `/ctf/join` for teams. From then on it only grows; anything else needs `/api/v2`. |
-| Repository | Renamed to `mniedermaier/CybICS-mgmt` once the restructure is merged. |
+| Repository | Renamed to `CybICS-lab/CybICS-mgmt` once the restructure is merged. |
 
 ## What existed before
 
