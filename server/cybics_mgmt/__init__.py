@@ -1,7 +1,7 @@
 """
 CybICS-mgmt: the optional central server for CybICS.
 
-An optional companion to CybICS (https://github.com/mniedermaier/CybICS).
+An optional companion to CybICS (https://github.com/CybICS-lab/CybICS).
 CybICS installations, virtual and physical, enrol as devices from their
 landing page. The organiser sees and manages them in the fleet, and runs CTF
 events in which devices report their team's solves to a shared scoreboard. A

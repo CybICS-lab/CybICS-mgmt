@@ -1,6 +1,6 @@
 # Integrating with CybICS
 
-This document lists the changes needed in the [CybICS](https://github.com/mniedermaier/CybICS)
+This document lists the changes needed in the [CybICS](https://github.com/CybICS-lab/CybICS)
 repository so that installations can connect to this server. None of them changes how CybICS
 behaves **until a user connects the installation in the landing page**: the feature is off by
 default and optional.

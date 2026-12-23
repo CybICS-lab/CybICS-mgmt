@@ -8,12 +8,12 @@
 <div align="center">
 
 [![License](https://img.shields.io/badge/license-MIT%20License-32c955)](/LICENSE)
-[![pytest](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/pytest.yml/badge.svg)](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/pytest.yml)
-[![client](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/client.yml/badge.svg)](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/client.yml)
-[![compose](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/compose.yml/badge.svg)](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/compose.yml)
-[![CodeQL](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/codeql.yml/badge.svg)](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/codeql.yml)
-[![TruffleHog](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/trufflehog.yaml/badge.svg)](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/trufflehog.yaml)
-[![Raspberry Pi image](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/rpi-image.yml/badge.svg)](https://github.com/mniedermaier/CybICS-mgmt/actions/workflows/rpi-image.yml)
+[![pytest](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/pytest.yml/badge.svg)](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/pytest.yml)
+[![client](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/client.yml/badge.svg)](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/client.yml)
+[![compose](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/compose.yml/badge.svg)](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/compose.yml)
+[![CodeQL](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/codeql.yml/badge.svg)](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/codeql.yml)
+[![TruffleHog](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/trufflehog.yaml/badge.svg)](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/trufflehog.yaml)
+[![Raspberry Pi image](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/rpi-image.yml/badge.svg)](https://github.com/CybICS-lab/CybICS-mgmt/actions/workflows/rpi-image.yml)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mniedermaier)
 </div>
 
@@ -25,7 +25,7 @@
 
 ## What is CybICS-mgmt?
 
-[CybICS](https://github.com/mniedermaier/CybICS) is an open-source training platform for industrial
+[CybICS](https://github.com/CybICS-lab/CybICS) is an open-source training platform for industrial
 control system security. It runs virtually in Docker or on a Raspberry Pi with a custom PCB, and it
 ships with 22 capture-the-flag challenges.
 
@@ -131,7 +131,7 @@ drawn by `tools/readme_animation.py`; the scoreboard was recorded from a real se
 | CTF: events, teams, scoreboard, moderation, audit | ✅ Ready |
 | Reference client (`client/cybics_mgmt_client.py`) | ✅ Ready, tested on Python 3.9 and 3.12 |
 | Raspberry Pi image of CybICS-mgmt with the `cybics-mgmt` access point | ✅ Built by CI, attached to every release |
-| CybICS: *Settings → CybICS-mgmt*, remote actions, boards joining `cybics-mgmt` on their own | ✅ In CybICS `main` ([CybICS#263](https://github.com/mniedermaier/CybICS/pull/263)), for the release after v1.2.4 |
+| CybICS: *Settings → CybICS-mgmt*, remote actions, boards joining `cybics-mgmt` on their own | ✅ In CybICS `main` ([CybICS#263](https://github.com/CybICS-lab/CybICS/pull/263)), for the release after v1.2.4 |
 
 ---
 
@@ -141,12 +141,12 @@ drawn by `tools/readme_animation.py`; the scoreboard was recorded from a real se
 
 - Docker with Docker Compose, or the [Raspberry Pi image](#-raspberry-pi-image)
 - For CTF events: the `ctf_config.json` of the CybICS version your participants run
-  (`software/landing/ctf_config.json` in the [CybICS](https://github.com/mniedermaier/CybICS) repository)
+  (`software/landing/ctf_config.json` in the [CybICS](https://github.com/CybICS-lab/CybICS) repository)
 
 ### Installation
 
 ```bash
-git clone https://github.com/mniedermaier/CybICS-mgmt.git
+git clone https://github.com/CybICS-lab/CybICS-mgmt.git
 cd CybICS-mgmt
 cp .env.example .env        # optional: adjust settings
 docker compose up -d --build
@@ -509,7 +509,7 @@ CybICS-mgmt is released under the **MIT License**. See [LICENSE](/LICENSE) for d
 ### Third-Party Components
 
 - **Inter** typeface: SIL Open Font License 1.1 (`server/cybics_mgmt/static/fonts/Inter-LICENSE.txt`)
-- **CybICS logo**: from the [CybICS](https://github.com/mniedermaier/CybICS) project, MIT License
+- **CybICS logo**: from the [CybICS](https://github.com/CybICS-lab/CybICS) project, MIT License
 
 ---
 
@@ -519,8 +519,8 @@ CybICS-mgmt is released under the **MIT License**. See [LICENSE](/LICENSE) for d
 </p>
 
 <p align="center">
-  <a href="https://github.com/mniedermaier/CybICS">🏭 CybICS</a> •
+  <a href="https://github.com/CybICS-lab/CybICS">🏭 CybICS</a> •
   <a href="docs/ARCHITECTURE.md">📘 Architecture</a> •
   <a href="docs/API.md">🔌 API</a> •
-  <a href="https://github.com/mniedermaier/CybICS-mgmt/issues">🐛 Report Issues</a>
+  <a href="https://github.com/CybICS-lab/CybICS-mgmt/issues">🐛 Report Issues</a>
 </p>

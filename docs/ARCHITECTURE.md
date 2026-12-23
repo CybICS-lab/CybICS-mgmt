@@ -2,7 +2,7 @@
 
 This document describes the CTF part of CybICS-mgmt and the device identity it rests on; the fleet
 part (groups, telemetry, jobs) is in [MGMT_DESIGN.md](MGMT_DESIGN.md). The server is an **optional**
-central point for events with several [CybICS](https://github.com/mniedermaier/CybICS) installations.
+central point for events with several [CybICS](https://github.com/CybICS-lab/CybICS) installations.
 Each one may be virtual (the Docker stack on a participant's laptop) or physical (a Raspberry Pi Zero
 2 W board). A CybICS installation never depends on this server: it validates flags and keeps progress
 locally, as it always has. Once a participant connects it from the landing page, it is a **device**
